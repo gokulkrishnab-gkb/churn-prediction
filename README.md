@@ -25,5 +25,8 @@ About 7,000 customers from the IBM "Telco Customer Churn" sample dataset on Kagg
 | XGBoost | 0.847 | 0.527 | 0.668 | 0.805 |
 
 All models are within 0.002 AUC of each other, so the simpler, more interpretable logistic regression is competitive with the tree models.
+Fold-to-fold spread in ROC-AUC is about 0.01, larger than the gaps between models, so none of the three is clearly better.
+
+![ROC and precision-recall curves](charts/roc_pr_curves.png)
 
 *In progress: tree models, imbalance, cost-based threshold and explanations.*
