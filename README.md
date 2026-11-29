@@ -29,4 +29,6 @@ Fold-to-fold spread in ROC-AUC is about 0.01, larger than the gaps between model
 
 ![ROC and precision-recall curves](charts/roc_pr_curves.png)
 
+**Class imbalance:** class weights raise recall from about 0.53 to 0.73-0.80 and lower precision from about 0.66 to 0.52-0.56, with no change in ROC-AUC. They only shift the operating point, so the threshold is chosen from business costs instead (next step).
+
 *In progress: tree models, imbalance, cost-based threshold and explanations.*
