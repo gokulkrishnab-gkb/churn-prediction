@@ -31,4 +31,11 @@ Fold-to-fold spread in ROC-AUC is about 0.01, larger than the gaps between model
 
 **Class imbalance:** class weights raise recall from about 0.53 to 0.73-0.80 and lower precision from about 0.66 to 0.52-0.56, with no change in ROC-AUC. They only shift the operating point, so the threshold is chosen from business costs instead (next step).
 
-*In progress: tree models, imbalance, cost-based threshold and explanations.*
+## From prediction to decision
+The data has no cost information, so the decision rests on stated assumptions (illustrative, in dollars): a retained customer keeps paying for 12 months, an offer retains 30% of would-be churners, and each offer costs $60.
+
+- The best threshold is 0.28, which targets about 39% of customers and is worth about $35,200 per 1,000 customers, against $29,100 at the default 0.5 and $11,500 for offering to everyone.
+- With a limited budget, targeting the top 20% of customers by risk captures 51% of churners (precision 68%).
+- The value depends heavily on the offer's success rate: with a $60 offer it falls to about $1,700 per 1,000 customers at 10% success and reaches about $77,000 at 50%. The success rate should be measured in an A/B test before a full rollout.
+
+![Net value by threshold](charts/cost_threshold.png)
