@@ -39,3 +39,8 @@ The data has no cost information, so the decision rests on stated assumptions (i
 - The value depends heavily on the offer's success rate: with a $60 offer it falls to about $1,700 per 1,000 customers at 10% success and reaches about $77,000 at 50%. The success rate should be measured in an A/B test before a full rollout.
 
 ![Net value by threshold](charts/cost_threshold.png)
+
+## What drives churn (SHAP)
+The most influential features in the XGBoost model are month-to-month contract, short tenure, higher monthly charges, no online security, fiber optic internet and no tech support. The same features lead in the logistic regression and random forest, so the picture does not depend on the model. SHAP shows what the model relies on, not what causes churn.
+
+![SHAP summary](charts/shap_summary.png)
