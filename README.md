@@ -7,3 +7,9 @@ A telecom company can offer a retention discount to a limited number of customer
 
 ## Data
 About 7,000 customers from the IBM "Telco Customer Churn" sample dataset on Kaggle (contract, tenure, services, charges, churn). The data is not included in this repo.
+
+- 7,043 customers; 26.5% churned. 11 new customers with a blank `TotalCharges` are set to 0 (not yet billed).
+- Churn is concentrated in month-to-month contracts ([X]% vs [Y]% for two-year).
+- Baseline: always predicting "stays" gives [X]% accuracy but catches 0% of churners, so evaluation focuses on recall and precision, not accuracy.
+
+![Churn by contract](charts/churn_by_contract.png)
