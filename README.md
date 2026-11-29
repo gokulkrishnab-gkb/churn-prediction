@@ -21,5 +21,9 @@ About 7,000 customers from the IBM "Telco Customer Churn" sample dataset on Kagg
 |---|---|---|---|---|
 | Baseline (always "stays") | 0.50 | 0.00 | n/a | 0.735 |
 | Logistic regression | 0.846 | 0.544 | 0.653 | 0.802 |
+| Random forest | 0.845 | 0.506 | 0.673 | 0.804 |
+| XGBoost | 0.847 | 0.527 | 0.668 | 0.805 |
+
+All models are within 0.002 AUC of each other, so the simpler, more interpretable logistic regression is competitive with the tree models.
 
 *In progress: tree models, imbalance, cost-based threshold and explanations.*
