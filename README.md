@@ -1,7 +1,5 @@
 # Customer Churn Prediction: who should get the retention offer?
 
-*Work in progress.*
-
 ## Business problem
 A telecom company can offer a retention discount to a limited number of customers. Which customers should get it, and is it worth the cost?
 
