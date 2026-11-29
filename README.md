@@ -13,3 +13,13 @@ About 7,000 customers from the IBM "Telco Customer Churn" sample dataset on Kagg
 - Baseline: always predicting "stays" gives 73.5% accuracy but catches 0% of churners, so evaluation focuses on recall and precision, not accuracy.
 
 ![Churn by contract](charts/churn_by_contract.png)
+
+## Results so far
+5-fold cross-validation on the training set (80% of customers), default 0.5 threshold:
+
+| Model | ROC-AUC | Recall | Precision | Accuracy |
+|---|---|---|---|---|
+| Baseline (always "stays") | 0.50 | 0.00 | n/a | 0.735 |
+| Logistic regression | 0.846 | 0.544 | 0.653 | 0.802 |
+
+*In progress: tree models, imbalance, cost-based threshold and explanations.*
