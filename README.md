@@ -44,3 +44,12 @@ The data has no cost information, so the decision rests on stated assumptions (i
 The most influential features in the XGBoost model are month-to-month contract, short tenure, higher monthly charges, no online security, fiber optic internet and no tech support. The same features lead in the logistic regression and random forest, so the picture does not depend on the model. SHAP shows what the model relies on, not what causes churn.
 
 ![SHAP summary](charts/shap_summary.png)
+
+### Final test-set result (used once, threshold fixed beforehand)
+- Test ROC-AUC 0.842 and PR-AUC 0.634, consistent with cross-validation.
+- At the 0.28 threshold the model targets 40% of customers, catching 78% of churners (precision 52%), worth about $33,000 per 1,000 customers under the stated assumptions, against about $28,500 at the default 0.5 and about $9,500 for offering to everyone.
+- With a limited budget, the top 20% of customers by risk captures 50% of churners (precision 66%).
+
+**Notebook:** [churn.ipynb](churn.ipynb)
+
+**Headline:** a logistic regression (test ROC-AUC 0.842) combined with a cost-based threshold targets 40% of customers and catches 78% of churners. Under stated assumptions this is worth about three and a half times as much as offering to everyone, but the value depends heavily on the offer's success rate, so the recommendation is to pilot it in an A/B test first.
